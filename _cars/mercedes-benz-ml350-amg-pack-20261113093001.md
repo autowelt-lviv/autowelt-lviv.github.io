@@ -3,11 +3,11 @@ layout: car
 post_hidden: false
 created_at: 2026-11-13T11:26:00.000+02:00
 title: Mercedes Benz ML350 AMG pack
-price_usd: 15950
+price_usd: 15500
 release_year: 2013
 engine: 3.0 Diesel
 drive: Повний привід
-is_sold: false
+is_sold: true
 under_deposit: false
 on_site: true
 photos:
