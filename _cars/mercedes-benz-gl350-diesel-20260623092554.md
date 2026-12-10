@@ -3,12 +3,12 @@ layout: car
 post_hidden: false
 created_at: 2026-12-05T12:09:00.000+02:00
 title: Mercedes Benz GL350 Diesel
-price_usd: 18800
+price_usd: 18000
 old_price_usd: 19300
 release_year: 2014
 engine: 3.0 Diesel
 drive: Повний привід
-is_sold: false
+is_sold: true
 under_deposit: false
 on_site: true
 photos:
