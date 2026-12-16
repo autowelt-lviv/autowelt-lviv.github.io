@@ -1,9 +1,9 @@
 ---
 layout: car
 post_hidden: false
-created_at: 2026-09-01T13:27:00.000+03:00
+created_at: 2026-12-16T14:56:00.000+02:00
 title: Mercedes Benz GL450 4matic
-price_usd: 14800
+price_usd: 16500
 release_year: 2015
 engine: 3.0 Бензин
 drive: Повний привід
@@ -11,18 +11,36 @@ is_sold: false
 under_deposit: false
 on_site: true
 photos:
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/1.jpg
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/2.jpg
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/3.jpg
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/4.jpg
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/5.jpg
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/6.jpg
-  - https://images.autowelt.lviv.ua/cars/Mercedes%20Benz%20GL450%204matic%20bfjh/7.jpg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4179%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4182%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4183%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4185%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4186%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4188%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4189%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4191%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4192%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4194%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4195%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4197%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4198%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4199%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4201%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
+  - https://images.autowelt.lviv.ua/cars/Mercedes%20GL450%20%D0%A1%D0%B8%D0%BD%D1%8F%202015/IMG_4203%C2%A0%E2%80%94%20%D0%B2%D0%B5%D0%BB%D0%B8%D0%BA%D0%B5.jpeg
 ---
-Автомобіль викуплений цілим та в дорозі з США.
+163тис км
 
-Заводиться та їде
+Автомобіль пригнаний з США.
 
-**Доступний для попереднього резерву з фіксацією ціни.**
+в рідному окрасі
 
-Доступне розтермінування та оплата частинами
+Комплектація:
+
+* камера заднього виду,
+* парк троник зад,
+* без ключовий доступ,
+* мульти кермо,
+* сліпі зони,
+* всі асистенти,
+* Xenon фари,
+* нова Pirelli гума,
