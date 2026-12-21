@@ -3,11 +3,12 @@ layout: car
 post_hidden: false
 created_at: 2026-09-04T14:40:00.000+03:00
 title: Audi A7 3.0T Prestige Sline
-price_usd: 13800
+price_usd: 12500
+old_price_usd: 13800
 release_year: 2015
 engine: 3.0 Бензин
 drive: Повний привід
-is_sold: false
+is_sold: true
 under_deposit: false
 on_site: true
 photos:
