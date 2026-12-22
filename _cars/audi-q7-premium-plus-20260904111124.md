@@ -3,7 +3,7 @@ layout: car
 post_hidden: false
 created_at: 2026-12-05T11:38:00.000+02:00
 title: Mercedes Benz S580 AMG W223
-price_usd: 67500
+price_usd: 66000
 old_price_usd: 69900
 release_year: 2020
 alt_release_year: 2021 Америка
