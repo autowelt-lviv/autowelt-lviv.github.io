@@ -1,6 +1,6 @@
 ---
 layout: car
-post_hidden: false
+post_hidden: true
 created_at: 2026-12-05T11:38:00.000+02:00
 title: Mercedes Benz S580 AMG W223
 price_usd: 66000
